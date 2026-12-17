@@ -5,7 +5,7 @@
 <h1 align="center">ГРЕНОК 3D</h1>
 
 <p align="center"><strong>Всероссийская сеть 3D-печати</strong></p>
-<p align="center"><a href="https://grenok-sn.github.io/GRENOK-SN/">??????? ?????? 3D</a></p>
+<p align="center"><a href="https://grenok-sn.github.io/GRENOK-SN/">Витрина ГРЕНОК 3D</a></p>
 <p align="center">
   <a href="https://grenok3d.ru/masters/anketa?utm_source=github&utm_medium=referral&utm_campaign=master_network"><strong>Стать мастером печати</strong></a> ·
   <a href="https://grenok3d.ru/calc"><strong>Рассчитать печать</strong></a> ·
