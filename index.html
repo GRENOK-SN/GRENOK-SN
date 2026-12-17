@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ГРЕНОК 3D — сеть мастеров 3D-печати. Подайте заявку мастера или отправьте модель на расчёт.">
+  <title>ГРЕНОК 3D — мастерам печати</title>
+  <link rel="icon" href="assets/grenok3d.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/vue.global.prod.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="container header-inner">
+      <a class="brand" href="./"><img src="assets/grenok3d.png" width="62" height="48" alt=""><strong>ГРЕНОК <span>3D</span></strong></a>
+      <nav aria-label="Разделы витрины"><a href="#masters">Мастерам</a><a href="#customers">Заказчикам</a><a href="https://github.com/GRENOK-SN/PSH-44">ПШ‑44</a></nav>
+    </div>
+  </header>
+  <main id="app">
+    <section class="container hero" id="masters">
+      <div class="hero-copy">
+        <p class="eyebrow">Всероссийская сеть 3D-печати</p>
+        <h1>Ваш 3D-принтер может приносить доход</h1>
+        <p class="lead">Подключайтесь к сети ГРЕНОК 3D. Расскажите, в каком городе печатаете, на каком принтере и с какими материалами работаете.</p>
+        <div class="actions">
+          <a class="button primary" href="https://grenok3d.ru/masters/anketa?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=master_network">Подать заявку мастера</a>
+          <a class="button secondary" href="#how">Как подключиться</a>
+        </div><p class="form-note">Для анкеты нужно войти или зарегистрироваться.</p>
+      </div>
+      <figure class="hero-media"><img src="assets/workshop.webp" alt="Мастер измеряет напечатанное крепление штангенциркулем" width="720" height="480" fetchpriority="high"></figure>
+    </section>
+    <section class="container section" id="how">
+      <h2>Как подключиться</h2>
+      <ol class="cards steps">
+        <li v-for="(step,index) in steps" :key="step.title">
+          <span class="step-number" aria-hidden="true">{{ index + 1 }}</span>
+          <h3>{{ step.title }}</h3><p>{{ step.body }}</p>
+        </li>
+      </ol>
+    </section>
+    <section class="container section split" id="customers">
+      <img class="customer-photo" src="assets/print-hero.webp" alt="Гибкая фигурка, крепление и органайзер" loading="lazy" width="720" height="480">
+      <div>
+        <h2>Нужно напечатать деталь?</h2>
+        <p class="lead">Загрузите STL, OBJ или 3MF либо пришлите ссылку. Калькулятор покажет предварительную стоимость, оператор подтвердит итоговую цену.</p>
+        <div class="actions">
+          <a class="button primary" href="https://grenok3d.ru/calc?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=customer_print">Рассчитать печать</a>
+          <a class="button secondary" href="https://grenok3d.ru/link-model">Отправить ссылку</a>
+        </div>
+      </div>
+    </section>
+    <section class="container section">
+      <h2>Частые вопросы мастеров</h2>
+      <div class="faq">
+        <details v-for="item in questions" :key="item.title"><summary>{{ item.title }}</summary><p>{{ item.body }}</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot"><div class="container footer-inner"><strong>ГРЕНОК 3D</strong><a href="https://grenok3d.ru/">grenok3d.ru</a><a href="https://github.com/GRENOK-SN/PSH-44">Открытый проект ПШ‑44</a></div></footer>
+</body>
+</html>
